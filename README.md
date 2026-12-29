@@ -79,5 +79,3 @@ Grade: B
 ## Author
 P.JOYCEE
 
-## Author
-Your Name
